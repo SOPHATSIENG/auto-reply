@@ -1,1 +1,0 @@
-{"timestamp":"2026-12-30T14:51:27.232Z","kind":"tool_blocked","harnessId":"lyra","detail":"Quality gate (maxNestingDepth) blocked deeply nested code in \"apps/api/src/telegram_webhook.test.ts\" (depth 8 > max 6). Flatten control flow with early returns or extract focused helpers.","toolName":"edit"}
