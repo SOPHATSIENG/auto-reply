@@ -1,0 +1,22 @@
+{
+  "name": "shop-bot-platform",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.5.3",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @shop-bot/web --filter @shop-bot/api dev",
+    "dev:web": "pnpm --filter @shop-bot/web dev",
+    "dev:api": "pnpm --filter @shop-bot/api dev",
+    "build": "pnpm --filter @shop-bot/web build",
+    "type-check": "pnpm -r type-check",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "smoke:api": "node scripts/smoke-api.mjs",
+    "db:generate": "pnpm --filter @shop-bot/db db:generate",
+    "db:migrate": "pnpm --filter @shop-bot/db db:migrate",
+    "db:seed": "pnpm --filter @shop-bot/api exec tsx ../../packages/db/src/seed.ts"
+  }
+}

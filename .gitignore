@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+apps/api/private/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,446 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Bot — Owner Approvals</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="eb8a1b85b944c7a6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'info': '#38BDF8',
+        'on-info': '#082F49',
+        'info-container': '#0C4A6E',
+        'on-info-container': '#BAE6FD',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'light-primary': '#0058BE',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2170E4',
+        'light-on-primary-container': '#FEFCFF',
+        'light-secondary': '#855300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA619',
+        'light-on-secondary-container': '#684000',
+        'light-tertiary': '#924700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B75B00',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#171C25',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D6DAE7',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#EAEEFB',
+        'light-surface-container-high': '#E4E8F5',
+        'light-surface-container-highest': '#DEE2EF',
+        'light-on-surface': '#171C25',
+        'light-surface-variant': '#DEE2F2',
+        'light-on-surface-variant': '#424754',
+        'light-outline': '#727785',
+        'light-outline-variant': '#C2C6D6',
+        'light-inverse-surface': '#2C303A',
+        'light-inverse-on-surface': '#ECF0FE',
+        'light-inverse-primary': '#ADC6FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#ADC6FF',
+        'dark-on-primary': '#002E6A',
+        'dark-primary-container': '#4D8EFF',
+        'dark-on-primary-container': '#001C46',
+        'dark-secondary': '#FFB95F',
+        'dark-on-secondary': '#472A00',
+        'dark-secondary-container': '#EE9800',
+        'dark-on-secondary-container': '#5B3800',
+        'dark-tertiary': '#FFB786',
+        'dark-on-tertiary': '#502400',
+        'dark-tertiary-container': '#DF7412',
+        'dark-on-tertiary-container': '#351600',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E131C',
+        'dark-on-background': '#DEE2EF',
+        'dark-surface': '#0E131C',
+        'dark-surface-dim': '#0E131C',
+        'dark-surface-bright': '#343943',
+        'dark-surface-container-lowest': '#090E17',
+        'dark-surface-container-low': '#171C25',
+        'dark-surface-container': '#1B2029',
+        'dark-surface-container-high': '#252A34',
+        'dark-surface-container-highest': '#30353F',
+        'dark-on-surface': '#DEE2EF',
+        'dark-surface-variant': '#424754',
+        'dark-on-surface-variant': '#C2C6D6',
+        'dark-outline': '#8C909F',
+        'dark-outline-variant': '#424754',
+        'dark-inverse-surface': '#DEE2EF',
+        'dark-inverse-on-surface': '#2C303A',
+        'dark-inverse-primary': '#005AC2',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Wix Madefor Display"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .khmer-text {
+      font-family: "Instrument Sans", "Noto Sans Khmer", sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+
+  <div class="min-h-screen flex flex-col lg:flex-row bg-dark-surface">
+
+    <!-- Left Navigation Sidebar (Shell Parity) -->
+    <aside class="w-full lg:w-60 shrink-0 border-b lg:border-b-0 lg:border-r border-dark-outline-variant bg-dark-surface-container-low flex flex-col justify-between p-gutter-md gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">smart_toy</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Shop Bot</span>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-dark-on-surface-variant">Admin Console</span>
+            </div>
+          </div>
+        </div>
+
+        <nav aria-label="Dashboard sections" class="flex flex-row lg:flex-col gap-gutter-xs overflow-x-auto">
+          <a href="../shop-bot-dashboard/ShopBotDashboard.html" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-md transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-md">Overview</span>
+          </a>
+          <a href="#approvals" class="inline-flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-md shrink-0">
+            <span class="inline-flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">support_agent</span>
+              <span data-design-text-token="label-md">Owner Approvals</span>
+            </span>
+            <span id="sidebar-pending-count" data-design-text-token="label-sm" class="px-gutter-xs rounded-full bg-warning-container text-on-warning-container font-mono text-label-sm tabular-nums">2</span>
+          </a>
+          <a href="../shop-bot-inbox/ShopBotInbox.html" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-md transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">forum</span>
+            <span data-design-text-token="label-md">Live Inbox</span>
+          </a>
+          <a href="../shop-bot-catalog/ShopBotCatalog.html" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-md transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-md">Catalog &amp; Stock</span>
+          </a>
+          <a href="../shop-bot-channels/ShopBotChannels.html" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-md transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">hub</span>
+            <span data-design-text-token="label-md">Channels</span>
+          </a>
+          <a href="../shop-bot-workflow/ShopBotWorkflow.html" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-md transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_tree</span>
+            <span data-design-text-token="label-md">Workflow Studio</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hidden lg:flex flex-col gap-gutter-xs p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Auto-Reply Active</span>
+        </div>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">API :4141 · DB OK</span>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header -->
+      <header class="sticky top-0 z-20 border-b border-dark-outline-variant bg-dark-surface-container-low px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Owner Approvals (ask.owner)</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            Escalated tickets (&lt; 0.85 confidence or low stock) synced with Telegram inline callbacks.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-info-container text-on-info-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">send</span>
+            Telegram Bot Linked
+          </span>
+        </div>
+      </header>
+
+      <!-- Approvals Split Workspace -->
+      <main id="approvals" class="p-gutter-xl grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left 5 Cols: Ticket Queue -->
+        <section aria-label="Approval ticket queue" class="xl:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Escalation Queue</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">owner_approvals</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <!-- Ticket #408 -->
+            <button type="button" data-ticket="408" class="ticket-row w-full text-left rounded-md bg-dark-surface-container-high border border-warning p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">#408 · Lina (Telegram)</span>
+                <span data-design-text-token="label-sm" class="px-gutter-xs py-0.5 rounded-full bg-warning-container text-on-warning-container font-mono text-label-sm tabular-nums">0.72 conf</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                Sony WH-1000XM5 Silver — verify tonight Phnom Penh delivery &amp; last unit.
+              </p>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-warning">Pending · 2m ago</span>
+            </button>
+
+            <!-- Ticket #409 -->
+            <button type="button" data-ticket="409" class="ticket-row w-full text-left rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-warning p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">#409 · Sokha (Instagram)</span>
+                <span data-design-text-token="label-sm" class="px-gutter-xs py-0.5 rounded-full bg-warning-container text-on-warning-container font-mono text-label-sm tabular-nums">1 left</span>
+              </div>
+              <p data-design-text-token="body-sm" class="khmer-text text-body-sm text-dark-on-surface-variant">
+                Keychron K2 Pro Brown Switch នៅសល់អត់? (Photo attached)
+              </p>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-warning">Pending · 6m ago</span>
+            </button>
+
+            <!-- Ticket #407 (Resolved) -->
+            <button type="button" data-ticket="407" class="ticket-row w-full text-left rounded-md bg-dark-surface-container border border-dark-outline-variant hover:border-dark-primary p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface">#407 · Pisey (Messenger)</span>
+                <span data-design-text-token="label-sm" class="px-gutter-xs py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Approved</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                Standing Desk 140cm + Cable Tray bundle discount request.
+              </p>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-success">Sent via Messenger · 18m ago</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Right 7 Cols: Ticket Inspector & Telegram Callback Actions -->
+        <section aria-label="Ticket inspector" class="xl:col-span-7 rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-md border-b border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <h2 id="detail-title" data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Ticket #408 · Lina</h2>
+                <span id="detail-status" data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Pending Owner</span>
+              </div>
+              <span id="detail-meta" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Channel: Telegram · Confidence: 0.72 (&lt; 0.85)</span>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-info">Step 5 -&gt; Step 6</span>
+          </div>
+
+          <!-- Customer Inquiry + Matched Catalog Row -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Customer Message</span>
+              <p id="detail-customer-msg" data-design-text-token="body-md" class="khmer-text text-body-md text-dark-on-surface">
+                &#34;Do you still have Sony WH-1000XM5 Silver for tonight delivery?&#34;
+              </p>
+            </div>
+
+            <div class="rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">PostgreSQL Stock Match (shop.match)</span>
+              <p id="detail-sku" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Sony WH-1000XM5 (Silver) · $329.00</p>
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <label for="stock-override" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Update stock_qty:</label>
+                <input id="stock-override" type="number" min="0" value="1" class="w-20 px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm tabular-nums focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+              </div>
+            </div>
+          </div>
+
+          <!-- Editable Bilingual Reply -->
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="draft-reply" data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">
+              Draft Bilingual Reply (reply.write)
+            </label>
+            <textarea id="draft-reply" rows="4" class="w-full rounded bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md khmer-text text-body-md text-dark-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">Hi Lina! Sony WH-1000XM5 (Silver) is in stock (1 unit left) at $329.00 with same-day Phnom Penh delivery tonight. Would you like me to reserve it for you?</textarea>
+          </div>
+
+          <!-- Telegram Inline Callback Actions -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm border-t border-dark-outline-variant">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button id="btn-approve-send" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">send</span>
+                <span data-design-text-token="label-lg">Approve &amp; Send</span>
+              </button>
+              <button id="btn-mark-oos" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-error-container text-dark-on-error-container font-label text-label-md hover:opacity-90 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">inventory</span>
+                <span data-design-text-token="label-md">Mark Out of Stock</span>
+              </button>
+            </div>
+            <span id="action-feedback" data-design-text-token="label-sm" class="font-mono text-label-sm text-success" hidden>
+              Dispatched via Telegram API
+            </span>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tickets = {
+        '408': {
+          title: 'Ticket #408 · Lina',
+          status: 'Pending Owner',
+          meta: 'Channel: Telegram · Confidence: 0.72 (< 0.85)',
+          msg: '"Do you still have Sony WH-1000XM5 Silver for tonight delivery?"',
+          sku: 'Sony WH-1000XM5 (Silver) · $329.00',
+          qty: 1,
+          reply: 'Hi Lina! Sony WH-1000XM5 (Silver) is in stock (1 unit left) at $329.00 with same-day Phnom Penh delivery tonight. Would you like me to reserve it for you?'
+        },
+        '409': {
+          title: 'Ticket #409 · Sokha',
+          status: 'Pending Owner',
+          meta: 'Channel: Instagram · Low stock alert (1 unit)',
+          msg: '"Keychron K2 Pro Brown Switch នៅសល់អត់?" (Photo scan matched)',
+          sku: 'Keychron K2 Pro (Brown) · $99.00',
+          qty: 1,
+          reply: 'បាទបង Keychron K2 Pro Brown Switch នៅសល់ 1 គ្រឿងចុងក្រោយ តម្លៃ $99.00។ បងចង់កក់ទុកឥឡូវទេបង?'
+        },
+        '407': {
+          title: 'Ticket #407 · Pisey',
+          status: 'Approved & Sent',
+          meta: 'Channel: Messenger · Approved by Owner',
+          msg: '"Standing Desk 140cm + Cable Tray bundle discount?"',
+          sku: 'Standing Desk 140cm + Cable Tray · $395.00',
+          qty: 7,
+          reply: 'សួស្តីបង! សម្រាប់ឈុត Standing Desk 140cm + Cable Tray តម្លៃពិសេស $395 ដឹកជញ្ជូននិងតម្លើងឥតគិតថ្លៃបង!'
+        }
+      };
+
+      var rows = document.querySelectorAll('.ticket-row');
+      var detailTitle = document.getElementById('detail-title');
+      var detailStatus = document.getElementById('detail-status');
+      var detailMeta = document.getElementById('detail-meta');
+      var detailMsg = document.getElementById('detail-customer-msg');
+      var detailSku = document.getElementById('detail-sku');
+      var stockInput = document.getElementById('stock-override');
+      var draftReply = document.getElementById('draft-reply');
+      var feedback = document.getElementById('action-feedback');
+
+      rows.forEach(function (row) {
+        row.addEventListener('click', function () {
+          var id = row.getAttribute('data-ticket');
+          var t = tickets[id];
+          if (!t) return;
+          rows.forEach(function (r) {
+            r.classList.remove('bg-dark-surface-container-high', 'border-warning');
+            r.classList.add('bg-dark-surface-container', 'border-dark-outline-variant');
+          });
+          row.classList.remove('bg-dark-surface-container', 'border-dark-outline-variant');
+          row.classList.add('bg-dark-surface-container-high', 'border-warning');
+
+          detailTitle.textContent = t.title;
+          detailStatus.textContent = t.status;
+          detailMeta.textContent = t.meta;
+          detailMsg.textContent = t.msg;
+          detailSku.textContent = t.sku;
+          stockInput.value = t.qty;
+          draftReply.value = t.reply;
+          feedback.hidden = true;
+        });
+      });
+
+      document.getElementById('btn-approve-send').addEventListener('click', function () {
+        detailStatus.textContent = 'Approved & Sent';
+        detailStatus.className = 'px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+        feedback.textContent = 'Approved & dispatched to customer via channel API';
+        feedback.hidden = false;
+      });
+
+      document.getElementById('btn-mark-oos').addEventListener('click', function () {
+        stockInput.value = 0;
+        detailStatus.textContent = 'Out of Stock';
+        detailStatus.className = 'px-gutter-sm py-0.5 rounded-full bg-dark-error-container text-dark-on-error-container font-label text-label-sm';
+        feedback.textContent = 'Updated stock_qty = 0 & sent OOS reply';
+        feedback.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>

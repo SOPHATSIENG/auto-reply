@@ -1,0 +1,658 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Bot — Catalog &amp; Stock</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="eb8a1b85b944c7a6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'success-container': '#064E3B',
+        'on-success-container': '#A7F3D0',
+        'info': '#38BDF8',
+        'on-info': '#082F49',
+        'info-container': '#0C4A6E',
+        'on-info-container': '#BAE6FD',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FDE68A',
+        'light-primary': '#0058BE',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2170E4',
+        'light-on-primary-container': '#FEFCFF',
+        'light-secondary': '#855300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA619',
+        'light-on-secondary-container': '#684000',
+        'light-tertiary': '#924700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B75B00',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#171C25',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D6DAE7',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#EAEEFB',
+        'light-surface-container-high': '#E4E8F5',
+        'light-surface-container-highest': '#DEE2EF',
+        'light-on-surface': '#171C25',
+        'light-surface-variant': '#DEE2F2',
+        'light-on-surface-variant': '#424754',
+        'light-outline': '#727785',
+        'light-outline-variant': '#C2C6D6',
+        'light-inverse-surface': '#2C303A',
+        'light-inverse-on-surface': '#ECF0FE',
+        'light-inverse-primary': '#ADC6FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#ADC6FF',
+        'dark-on-primary': '#002E6A',
+        'dark-primary-container': '#4D8EFF',
+        'dark-on-primary-container': '#001C46',
+        'dark-secondary': '#FFB95F',
+        'dark-on-secondary': '#472A00',
+        'dark-secondary-container': '#EE9800',
+        'dark-on-secondary-container': '#5B3800',
+        'dark-tertiary': '#FFB786',
+        'dark-on-tertiary': '#502400',
+        'dark-tertiary-container': '#DF7412',
+        'dark-on-tertiary-container': '#351600',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E131C',
+        'dark-on-background': '#DEE2EF',
+        'dark-surface': '#0E131C',
+        'dark-surface-dim': '#0E131C',
+        'dark-surface-bright': '#343943',
+        'dark-surface-container-lowest': '#090E17',
+        'dark-surface-container-low': '#171C25',
+        'dark-surface-container': '#1B2029',
+        'dark-surface-container-high': '#252A34',
+        'dark-surface-container-highest': '#30353F',
+        'dark-on-surface': '#DEE2EF',
+        'dark-surface-variant': '#424754',
+        'dark-on-surface-variant': '#C2C6D6',
+        'dark-outline': '#8C909F',
+        'dark-outline-variant': '#424754',
+        'dark-inverse-surface': '#DEE2EF',
+        'dark-inverse-on-surface': '#2C303A',
+        'dark-inverse-primary': '#005AC2',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Wix Madefor Display"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+
+  <div class="min-h-screen flex flex-col lg:flex-row bg-dark-surface">
+
+    <!-- Left Navigation Sidebar (Shell Parity) -->
+    <aside class="w-full lg:w-60 shrink-0 border-b lg:border-b-0 lg:border-r border-dark-outline-variant bg-dark-surface-container-low flex flex-col justify-between p-gutter-md gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">smart_toy</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Shop Bot</span>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-dark-on-surface-variant">Admin Console</span>
+            </div>
+          </div>
+        </div>
+
+        <nav aria-label="Dashboard sections" class="flex flex-row lg:flex-col gap-gutter-xs overflow-x-auto">
+          <a href="../shop-bot-dashboard/ShopBotDashboard.html" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-md transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-md">Overview</span>
+          </a>
+          <a href="../shop-bot-approvals/ShopBotApprovals.html" class="inline-flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-md transition-colors duration-state-change shrink-0">
+            <span class="inline-flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">support_agent</span>
+              <span data-design-text-token="label-md">Owner Approvals</span>
+            </span>
+            <span data-design-text-token="label-sm" class="px-gutter-xs rounded-full bg-warning-container text-on-warning-container font-mono text-label-sm tabular-nums">2</span>
+          </a>
+          <a href="../shop-bot-inbox/ShopBotInbox.html" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-md transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">forum</span>
+            <span data-design-text-token="label-md">Live Inbox</span>
+          </a>
+          <a href="#catalog" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface font-label text-label-md shrink-0">
+            <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-md">Catalog &amp; Stock</span>
+          </a>
+          <a href="../shop-bot-channels/ShopBotChannels.html" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-md transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">hub</span>
+            <span data-design-text-token="label-md">Channels</span>
+          </a>
+          <a href="../shop-bot-workflow/ShopBotWorkflow.html" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container font-label text-label-md transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_tree</span>
+            <span data-design-text-token="label-md">Workflow Studio</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hidden lg:flex flex-col gap-gutter-xs p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Auto-Reply Active</span>
+        </div>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">API :4141 · DB OK</span>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header -->
+      <header class="sticky top-0 z-20 border-b border-dark-outline-variant bg-dark-surface-container-low px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Catalog &amp; Stock (PostgreSQL)</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            Source of truth for shop.match queries, USD prices, delivery notes, and photo embeddings.
+          </p>
+        </div>
+
+        <button id="btn-add-sku" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg hover:opacity-90">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Add Product SKU</span>
+        </button>
+      </header>
+
+      <main id="catalog" class="p-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Summary Strip (Computed Live from Table) -->
+        <section aria-label="Inventory summary" class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="rounded bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Total SKUs</span>
+            <span id="stat-total" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface tabular-nums">5</span>
+          </div>
+          <div class="rounded bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Auto-Reply Ready (&gt;2)</span>
+            <span id="stat-in-stock" data-design-text-token="headline-md" class="font-headline text-headline-md text-success tabular-nums">3</span>
+          </div>
+          <div class="rounded bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Low Stock (1–2)</span>
+            <span id="stat-low-stock" data-design-text-token="headline-md" class="font-headline text-headline-md text-warning tabular-nums">1</span>
+          </div>
+          <div class="rounded bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">Out of Stock (ask.owner)</span>
+            <span id="stat-oos" data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-error tabular-nums">1</span>
+          </div>
+        </section>
+
+        <!-- Inline Add Product SKU Form (Hidden by Default) -->
+        <section id="add-sku-panel" hidden class="rounded-md bg-dark-surface-container border border-dark-primary p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-headline text-title-md text-dark-on-surface">Add New Product SKU</h2>
+            <button id="btn-cancel-sku" type="button" class="font-label text-label-sm text-dark-on-surface-variant hover:text-dark-on-surface">Cancel</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-gutter-sm">
+            <input id="new-sku" type="text" placeholder="SKU (e.g. KEY-K2-PRO)" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <input id="new-name" type="text" placeholder="Product Name" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-body text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <input id="new-specs" type="text" placeholder="Specs" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-body text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <input id="new-price" type="number" min="1" step="0.01" placeholder="Price USD" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <input id="new-qty" type="number" min="0" placeholder="Stock Qty" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-mono text-mono-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <button id="btn-save-sku" type="button" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-primary-container text-dark-on-primary-container font-label text-label-md hover:opacity-90">Save SKU</button>
+          </div>
+        </section>
+
+        <!-- Search & Filter Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <input id="sku-search" type="search" aria-label="Search SKU or product name" placeholder="Search SKU, name, or specs..." class="w-full sm:w-72 px-gutter-md py-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface placeholder:text-dark-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <div class="inline-flex items-center p-1 rounded bg-dark-surface-container border border-dark-outline-variant gap-gutter-xs">
+              <button type="button" data-stock-filter="all" class="stock-filter px-gutter-sm py-gutter-xs rounded-sm bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm">All</button>
+              <button type="button" data-stock-filter="ready" class="stock-filter px-gutter-sm py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">In Stock</button>
+              <button type="button" data-stock-filter="low" class="stock-filter px-gutter-sm py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">Low</button>
+              <button type="button" data-stock-filter="oos" class="stock-filter px-gutter-sm py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface font-label text-label-sm">Out of Stock</button>
+            </div>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant">Table: products (Drizzle ORM)</span>
+        </div>
+
+        <!-- Products Table -->
+        <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-dark-outline-variant bg-dark-surface-container-low">
+                <th class="px-gutter-md py-gutter-sm font-label text-label-sm text-dark-on-surface-variant">SKU</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-sm text-dark-on-surface-variant">Product &amp; Specs</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-sm text-dark-on-surface-variant">Price (USD)</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-sm text-dark-on-surface-variant">Stock Qty</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-sm text-dark-on-surface-variant">Bot Routing (check.sure)</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-sm text-dark-on-surface-variant">Delivery Note</th>
+              </tr>
+            </thead>
+            <tbody id="catalog-tbody" class="divide-y divide-dark-outline-variant">
+              <tr class="sku-row" data-qty="4">
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-info">MX-MASTER-3</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <div class="w-10 h-8 rounded-sm bg-light-surface-container-lowest p-0.5 shrink-0">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVaLwMDjQ4L4D0zqYMyFGH4cOxBk9cfitQnIltEnf9NiyQpDRrPjP9dDVcUByVDKzXEcLRCdsR3TO_RvmwlPCWGwwFuVeDc0ee_oYKzdyGwNtwZxCGd-18-8E1pUigXK5rUoeWYNZO9AgfQVl6bITcklNin3BcifwvygjE07bV_jb7LD0FweoYb0N64IHdmGyIgdFQqYWTRMBwDqVxqTw8qDg6vbCiahox7grzDh5EMrPDh4S0KSwMguDjcQ" alt="Logitech MX Master 3" class="w-full h-full object-contain" data-stitch-original-src="c15c77bf5798d493===../../images/mx_master_3_mouse.jpg">
+                    </div>
+                    <div class="flex flex-col">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Logitech MX Master 3 Mouse</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Wireless · Ergonomic · 4000 DPI</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-dark-on-surface tabular-nums">$109.00</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <div class="inline-flex items-center gap-gutter-xs">
+                    <button type="button" aria-label="Decrease MX Master 3 stock" class="qty-dec w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">-</button>
+                    <span class="qty-val w-8 text-center font-mono text-mono-sm text-success tabular-nums">4</span>
+                    <button type="button" aria-label="Increase MX Master 3 stock" class="qty-inc w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">+</button>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <span class="routing-badge px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Auto-Reply Ready</span>
+                </td>
+                <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-dark-on-surface-variant">Same-day Phnom Penh (Free)</td>
+              </tr>
+
+              <tr class="sku-row" data-qty="7">
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-info">DESK-140-PRO</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Standing Desk 140cm</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Dual motor · Matte Walnut</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-dark-on-surface tabular-nums">$380.00</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <div class="inline-flex items-center gap-gutter-xs">
+                    <button type="button" aria-label="Decrease Standing Desk stock" class="qty-dec w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">-</button>
+                    <span class="qty-val w-8 text-center font-mono text-mono-sm text-success tabular-nums">7</span>
+                    <button type="button" aria-label="Increase Standing Desk stock" class="qty-inc w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">+</button>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <span class="routing-badge px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Auto-Reply Ready</span>
+                </td>
+                <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-dark-on-surface-variant">Free delivery + assembly</td>
+              </tr>
+
+              <tr class="sku-row" data-qty="1">
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-info">SONY-XM5-SLV</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Sony WH-1000XM5 (Silver)</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">ANC · 30h battery · USB-C</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-dark-on-surface tabular-nums">$329.00</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <div class="inline-flex items-center gap-gutter-xs">
+                    <button type="button" aria-label="Decrease Sony XM5 stock" class="qty-dec w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">-</button>
+                    <span class="qty-val w-8 text-center font-mono text-mono-sm text-warning tabular-nums">1</span>
+                    <button type="button" aria-label="Increase Sony XM5 stock" class="qty-inc w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">+</button>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <span class="routing-badge px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Low Stock · Alert</span>
+                </td>
+                <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-dark-on-surface-variant">Same-day Phnom Penh</td>
+              </tr>
+
+              <tr class="sku-row" data-qty="3">
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-info">EDIFIER-S880</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Edifier S880DB Bookshelf</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Hi-Res · Bluetooth · 88W RMS</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-dark-on-surface tabular-nums">$249.00</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <div class="inline-flex items-center gap-gutter-xs">
+                    <button type="button" aria-label="Decrease Edifier S880 stock" class="qty-dec w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">-</button>
+                    <span class="qty-val w-8 text-center font-mono text-mono-sm text-success tabular-nums">3</span>
+                    <button type="button" aria-label="Increase Edifier S880 stock" class="qty-inc w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">+</button>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <span class="routing-badge px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Auto-Reply Ready</span>
+                </td>
+                <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-dark-on-surface-variant">Next-day province shipping</td>
+              </tr>
+
+              <tr class="sku-row" data-qty="0">
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-info">CABLE-TRAY-BLK</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Under-Desk Cable Tray</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Steel · Matte Black · 60cm</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-sm font-mono text-mono-sm text-dark-on-surface tabular-nums">$19.00</td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <div class="inline-flex items-center gap-gutter-xs">
+                    <button type="button" aria-label="Decrease Cable Tray stock" class="qty-dec w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">-</button>
+                    <span class="qty-val w-8 text-center font-mono text-mono-sm text-dark-error tabular-nums">0</span>
+                    <button type="button" aria-label="Increase Cable Tray stock" class="qty-inc w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">+</button>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-sm">
+                  <span class="routing-badge px-gutter-sm py-0.5 rounded-full bg-dark-error-container text-dark-on-error-container font-label text-label-sm">0 Stock -&gt; ask.owner</span>
+                </td>
+                <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-dark-on-surface-variant">Restocking Friday</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var activeFilter = 'all';
+      var tbody = document.getElementById('catalog-tbody');
+      var search = document.getElementById('sku-search');
+      var statTotal = document.getElementById('stat-total');
+      var statInStock = document.getElementById('stat-in-stock');
+      var statLow = document.getElementById('stat-low-stock');
+      var statOos = document.getElementById('stat-oos');
+
+      function updateRowState(row, qty) {
+        row.dataset.qty = String(qty);
+        var val = row.querySelector('.qty-val');
+        var badge = row.querySelector('.routing-badge');
+        if (val) {
+          val.textContent = String(qty);
+          val.classList.remove('text-success', 'text-warning', 'text-dark-error');
+          if (qty === 0) val.classList.add('text-dark-error');
+          else if (qty <= 2) val.classList.add('text-warning');
+          else val.classList.add('text-success');
+        }
+        if (badge) {
+          badge.classList.remove(
+            'bg-success-container', 'text-on-success-container',
+            'bg-warning-container', 'text-on-warning-container',
+            'bg-dark-error-container', 'text-dark-on-error-container'
+          );
+          if (qty === 0) {
+            badge.textContent = '0 Stock -> ask.owner';
+            badge.classList.add('bg-dark-error-container', 'text-dark-on-error-container');
+          } else if (qty <= 2) {
+            badge.textContent = 'Low Stock · Alert';
+            badge.classList.add('bg-warning-container', 'text-on-warning-container');
+          } else {
+            badge.textContent = 'Auto-Reply Ready';
+            badge.classList.add('bg-success-container', 'text-on-success-container');
+          }
+        }
+      }
+
+      function recalcStats() {
+        var rows = document.querySelectorAll('.sku-row');
+        var ready = 0;
+        var low = 0;
+        var oos = 0;
+        rows.forEach(function (row) {
+          var q = parseInt(row.dataset.qty || '0', 10);
+          if (q === 0) oos += 1;
+          else if (q <= 2) low += 1;
+          else ready += 1;
+        });
+        if (statTotal) statTotal.textContent = String(rows.length);
+        if (statInStock) statInStock.textContent = String(ready);
+        if (statLow) statLow.textContent = String(low);
+        if (statOos) statOos.textContent = String(oos);
+      }
+
+      function applyFilters() {
+        var q = search ? search.value.trim().toLowerCase() : '';
+        document.querySelectorAll('.sku-row').forEach(function (row) {
+          var qty = parseInt(row.dataset.qty || '0', 10);
+          var matchesSearch = q === '' || row.textContent.toLowerCase().indexOf(q) !== -1;
+          var matchesStock =
+            activeFilter === 'all' ||
+            (activeFilter === 'ready' && qty > 2) ||
+            (activeFilter === 'low' && qty >= 1 && qty <= 2) ||
+            (activeFilter === 'oos' && qty === 0);
+          row.hidden = !(matchesSearch && matchesStock);
+        });
+      }
+
+      function wireRow(row) {
+        var dec = row.querySelector('.qty-dec');
+        var inc = row.querySelector('.qty-inc');
+        if (dec) {
+          dec.addEventListener('click', function () {
+            var current = parseInt(row.dataset.qty || '0', 10);
+            updateRowState(row, Math.max(0, current - 1));
+            recalcStats();
+            applyFilters();
+          });
+        }
+        if (inc) {
+          inc.addEventListener('click', function () {
+            var current = parseInt(row.dataset.qty || '0', 10);
+            updateRowState(row, current + 1);
+            recalcStats();
+            applyFilters();
+          });
+        }
+      }
+
+      document.querySelectorAll('.sku-row').forEach(wireRow);
+      recalcStats();
+
+      if (search) {
+        search.addEventListener('input', applyFilters);
+      }
+
+      var filterBtns = document.querySelectorAll('.stock-filter');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeFilter = btn.dataset.stockFilter || 'all';
+          filterBtns.forEach(function (b) {
+            b.classList.remove('bg-dark-primary-container', 'text-dark-on-primary-container');
+            b.classList.add('text-dark-on-surface-variant');
+          });
+          btn.classList.add('bg-dark-primary-container', 'text-dark-on-primary-container');
+          btn.classList.remove('text-dark-on-surface-variant');
+          applyFilters();
+        });
+      });
+
+      var addBtn = document.getElementById('btn-add-sku');
+      var addPanel = document.getElementById('add-sku-panel');
+      var cancelBtn = document.getElementById('btn-cancel-sku');
+      var saveBtn = document.getElementById('btn-save-sku');
+      var inputSku = document.getElementById('new-sku');
+      var inputName = document.getElementById('new-name');
+      var inputSpecs = document.getElementById('new-specs');
+      var inputPrice = document.getElementById('new-price');
+      var inputQty = document.getElementById('new-qty');
+
+      if (addBtn && addPanel) {
+        addBtn.addEventListener('click', function () {
+          addPanel.hidden = !addPanel.hidden;
+          if (!addPanel.hidden && inputSku) inputSku.focus();
+        });
+      }
+      if (cancelBtn && addPanel) {
+        cancelBtn.addEventListener('click', function () {
+          addPanel.hidden = true;
+        });
+      }
+      if (saveBtn && tbody) {
+        saveBtn.addEventListener('click', function () {
+          var sku = (inputSku && inputSku.value.trim().toUpperCase()) || '';
+          var name = (inputName && inputName.value.trim()) || '';
+          if (!sku || !name) return;
+          var specs = (inputSpecs && inputSpecs.value.trim()) || 'Standard spec';
+          var priceNum = parseFloat(inputPrice && inputPrice.value ? inputPrice.value : '0');
+          var priceStr = '$' + (isNaN(priceNum) ? 0 : priceNum).toFixed(2);
+          var qtyNum = Math.max(0, parseInt(inputQty && inputQty.value ? inputQty.value : '0', 10) || 0);
+
+          var tr = document.createElement('tr');
+          tr.className = 'sku-row';
+          tr.dataset.qty = String(qtyNum);
+
+          var tdSku = document.createElement('td');
+          tdSku.className = 'px-gutter-md py-gutter-sm font-mono text-mono-sm text-info';
+          tdSku.textContent = sku;
+
+          var tdProd = document.createElement('td');
+          tdProd.className = 'px-gutter-md py-gutter-sm';
+          var prodWrap = document.createElement('div');
+          prodWrap.className = 'flex flex-col';
+          var prodName = document.createElement('span');
+          prodName.className = 'font-label text-label-md text-dark-on-surface';
+          prodName.textContent = name;
+          var prodSpecs = document.createElement('span');
+          prodSpecs.className = 'font-body text-body-sm text-dark-on-surface-variant';
+          prodSpecs.textContent = specs;
+          prodWrap.appendChild(prodName);
+          prodWrap.appendChild(prodSpecs);
+          tdProd.appendChild(prodWrap);
+
+          var tdPrice = document.createElement('td');
+          tdPrice.className = 'px-gutter-md py-gutter-sm font-mono text-mono-sm text-dark-on-surface tabular-nums';
+          tdPrice.textContent = priceStr;
+
+          var tdQty = document.createElement('td');
+          tdQty.className = 'px-gutter-md py-gutter-sm';
+          var qtyWrap = document.createElement('div');
+          qtyWrap.className = 'inline-flex items-center gap-gutter-xs';
+          var decBtn = document.createElement('button');
+          decBtn.type = 'button';
+          decBtn.className = 'qty-dec w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface';
+          decBtn.textContent = '-';
+          var qtySpan = document.createElement('span');
+          qtySpan.className = 'qty-val w-8 text-center font-mono text-mono-sm tabular-nums';
+          var incBtn = document.createElement('button');
+          incBtn.type = 'button';
+          incBtn.className = 'qty-inc w-6 h-6 rounded-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface';
+          incBtn.textContent = '+';
+          qtyWrap.appendChild(decBtn);
+          qtyWrap.appendChild(qtySpan);
+          qtyWrap.appendChild(incBtn);
+          tdQty.appendChild(qtyWrap);
+
+          var tdRoute = document.createElement('td');
+          tdRoute.className = 'px-gutter-md py-gutter-sm';
+          var routeSpan = document.createElement('span');
+          routeSpan.className = 'routing-badge px-gutter-sm py-0.5 rounded-full font-label text-label-sm';
+          tdRoute.appendChild(routeSpan);
+
+          var tdNote = document.createElement('td');
+          tdNote.className = 'px-gutter-md py-gutter-sm font-body text-body-sm text-dark-on-surface-variant';
+          tdNote.textContent = 'Same-day Phnom Penh ($1.50)';
+
+          tr.appendChild(tdSku);
+          tr.appendChild(tdProd);
+          tr.appendChild(tdPrice);
+          tr.appendChild(tdQty);
+          tr.appendChild(tdRoute);
+          tr.appendChild(tdNote);
+
+          tbody.prepend(tr);
+          updateRowState(tr, qtyNum);
+          wireRow(tr);
+          recalcStats();
+          applyFilters();
+
+          if (inputSku) inputSku.value = '';
+          if (inputName) inputName.value = '';
+          if (inputSpecs) inputSpecs.value = '';
+          if (inputPrice) inputPrice.value = '';
+          if (inputQty) inputQty.value = '';
+          if (addPanel) addPanel.hidden = true;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

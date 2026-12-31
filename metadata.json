@@ -1,0 +1,6 @@
+{
+  "name": "Shop Bot",
+  "description": "Omnichannel Auto-Reply & Inventory AI operations console for Messenger, Instagram, and Telegram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

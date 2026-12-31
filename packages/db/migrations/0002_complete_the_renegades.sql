@@ -1,0 +1,1 @@
+ALTER TABLE "approval_tickets" ALTER COLUMN "matched_sku" DROP NOT NULL;

@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798106053951,
+      "tag": "0000_wet_psynapse",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798166376737,
+      "tag": "0001_lonely_banshee",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798167852710,
+      "tag": "0002_complete_the_renegades",
+      "breakpoints": true
+    }
+  ]
+}
